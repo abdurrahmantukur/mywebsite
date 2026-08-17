@@ -1,0 +1,13 @@
+// Show a message when the contact form is submitted
+
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Thank you! Your message has been received.");
+
+    form.reset();
+
+});
